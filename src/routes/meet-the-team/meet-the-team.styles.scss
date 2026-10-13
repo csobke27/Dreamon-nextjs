@@ -1,0 +1,94 @@
+.meet-the-team-page{
+    min-height: calc(100vh - (90px + 16px)); // Adjust for navbar height and margin
+    display: flex;
+    flex-direction: column;
+    font: normal normal normal 24px/1.25em Museo700, serif;
+    color: white;
+}
+
+.meet-the-team-title{
+    font-size: 70px;
+}
+
+.team-interview-grid {
+    margin-top: 2rem;
+}
+
+.team-interview-card {
+    height: 100%;
+}
+
+.team-interview-details-content {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.team-interview-details-picture {
+    display: block;
+    width: min(100%, 400px);
+    height: auto;
+    margin: 0 auto 2rem;
+}
+
+.team-interview-picture {
+    max-width: 200px;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    filter: grayscale(60%);
+    transform: scale(1);
+    transition: filter 400ms ease, transform 400ms ease;
+    
+}
+
+.team-interview-question {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+.team-interview-response {
+    font-size: 18px;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.team-interview-response figure {
+    max-width: 100%;
+    margin: 1.5rem auto;
+}
+
+.team-interview-response img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: min(70vh, 600px);
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.team-interview-card.selected .team-interview-picture{
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+}
+
+.team-interview-card:hover .team-interview-picture,
+.team-interview-card:focus-within .team-interview-picture {
+    filter: grayscale(0%);
+    transform: scale(1.12);
+}
+
+.team-interview-card.selected .team-interview-picture{
+    border: 4px solid #ffffff;
+    border-radius: 8px;
+    filter: grayscale(0%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .team-interview-picture {
+        transition: none;
+    }
+}

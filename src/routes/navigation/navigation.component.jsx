@@ -73,6 +73,7 @@ const Navigation = () => {
                             <Nav className="justify-content-end flex-grow-1 pe-3">
                                 <Nav.Link as={Link} href="/">Home</Nav.Link>
                                 <Nav.Link as={Link} href="/about-us">About Us</Nav.Link>
+                                <Nav.Link as={Link} href="/meet-the-team">Meet the Team</Nav.Link>
                                 <Nav.Link as={Link} href="/nyx-legacy">Nyx Legacy</Nav.Link>
                                 <Nav.Link as={Link} href="/blog">Blog</Nav.Link>
                                 {!loading && (
