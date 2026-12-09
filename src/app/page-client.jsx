@@ -8,6 +8,7 @@ import Col from "react-bootstrap/Col";
 import Image from "react-bootstrap/Image";
 
 import Animation from "../components/animation-section/animation-section.component";
+import AnimatedLogo from "../components/animated-logo/animated-logo.component";
 
 export default function HomePageClient() {
   return (
@@ -15,7 +16,8 @@ export default function HomePageClient() {
       <Row>
         <Col>
           <div className="text-center">
-            <Image src="/images/dreamonlogo-new.png" alt="Logo" className="home-logo" fluid />
+            <AnimatedLogo className="home-logo fluid" />
+            {/* <Image src="/images/dreamonlogo-new.png" alt="Logo" className="home-logo" fluid /> */}
           </div>
         </Col>
       </Row>

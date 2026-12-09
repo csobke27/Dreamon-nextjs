@@ -1,0 +1,167 @@
+.animated-logo {
+  box-sizing: border-box;
+  position: relative;
+  width: min(100%, 926px);
+  margin-inline: auto;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+
+  .logo {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .patch,
+  .character {
+    position: absolute;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .patch {
+    top: 19.61853%;
+    left: 69.11447%;
+    width: 13.17495%;
+    height: 33.78747%;
+  }
+
+  .character {
+    top: 0;
+    left: 0;
+    overflow: visible;
+    width: 100%;
+    height: 100%;
+  }
+
+  &.active {
+    .patch,
+    .character {
+      visibility: visible;
+    }
+
+    .swirl {
+      animation: wiggle 2s both;
+    }
+
+    .eyes {
+      animation: open-eyes 2s both;
+    }
+
+    .arms {
+      animation: reach 2s both;
+    }
+  }
+
+  .trigger {
+    position: absolute;
+    top: 19.61853%;
+    left: 69.11447%;
+    width: 13.17495%;
+    height: 33.78747%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    touch-action: manipulation;
+
+    &:focus-visible {
+      outline: 2px solid #ceff8d;
+      outline-offset: 2px;
+      border-radius: 50%;
+    }
+  }
+
+  .swirl {
+    transform-origin: 701px 134px;
+  }
+
+  .eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .arms {
+    transform-origin: 701px 149px;
+  }
+}
+
+@keyframes wiggle {
+  0%,
+  100% {
+    transform: none;
+  }
+
+  10%,
+  29%,
+  48%,
+  67%,
+  83% {
+    transform: translate(-3px, -2px) rotate(-9deg);
+  }
+
+  19%,
+  39%,
+  58%,
+  76% {
+    transform: translate(3px, 1px) rotate(9deg);
+  }
+
+  93% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes open-eyes {
+  0%,
+  100% {
+    transform: scaleY(.04);
+    opacity: 0;
+  }
+
+  10%,
+  83% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+
+  59% {
+    transform: scaleY(1);
+  }
+
+  63% {
+    transform: scaleY(.12);
+  }
+
+  67% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes reach {
+  0%,
+  100% {
+    transform: scale(.45);
+    opacity: 0;
+  }
+
+  14%,
+  82% {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-logo.active {
+    .swirl,
+    .eyes,
+    .arms {
+      animation: none;
+    }
+  }
+}
