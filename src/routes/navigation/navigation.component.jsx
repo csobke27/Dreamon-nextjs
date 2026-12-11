@@ -13,6 +13,9 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { useAuth } from "../../context/auth-context";
 
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faYoutube, faInstagram, faFacebook, faReddit, faXTwitter } from '@fortawesome/free-brands-svg-icons';
+
 const Navigation = () => {
     const pathname = usePathname();
     const { user, loading } = useAuth();
@@ -86,28 +89,28 @@ const Navigation = () => {
                                 {/* <Nav.Link href="https://www.gofundme.com/f/nyx-legacy-a-story-to-be-told">GoFundMe</Nav.Link> */}
                                 <Row>
                                     <Col className="text-center">
-                                        <Nav.Link href="https://discord.gg/dzW8VxDh4a" target="_blank" rel="noopener noreferrer">
-                                            <img alt="Discord" src="/images/discord-circle.png" width="30" height="30" className="me-2" />
-                                        </Nav.Link>
-                                    </Col>
-                                    <Col className="text-center">
-                                        <Nav.Link href="https://www.twitch.tv/rattacookie" target="_blank" rel="noopener noreferrer">
-                                            <img alt="Twitch" src="/images/twitch-circle.png" width="30" height="30" className="me-2" />
-                                        </Nav.Link>
-                                    </Col>
-                                    <Col className="text-center">
                                         <Nav.Link href="https://www.youtube.com/@DreamonInteractive" target="_blank" rel="noopener noreferrer">
-                                            <img alt="YouTube" src="/images/youtube-circle.png" width="30" height="30" className="me-2" />
+                                            <FontAwesomeIcon icon={faYoutube} aria-hidden="true" />
                                         </Nav.Link>
                                     </Col>
                                     <Col className="text-center">
-                                        <Nav.Link href="https://www.facebook.com/profile.php?id=61573985252362" target="_blank" rel="noopener noreferrer">
-                                            <img alt="Facebook" src="/images/facebook-circle.png" width="30" height="30" className="me-2" />
+                                        <Nav.Link href="https://www.instagram.com/dreamoninteractive/" target="_blank" rel="noopener noreferrer">
+                                            <FontAwesomeIcon icon={faInstagram} aria-hidden="true" />
                                         </Nav.Link>
                                     </Col>
                                     <Col className="text-center">
-                                        <Nav.Link href="https://www.tiktok.com/@dreamonsocial" target="_blank" rel="noopener noreferrer">
-                                            <img alt="TikTok" src="/images/tiktok-circle.png" width="30" height="30" className="me-2" />
+                                        <Nav.Link href="https://www.facebook.com/DreamonInteractive/" target="_blank" rel="noopener noreferrer">
+                                            <FontAwesomeIcon icon={faFacebook} aria-hidden="true" />
+                                        </Nav.Link>
+                                    </Col>
+                                    <Col className="text-center">
+                                        <Nav.Link href="https://www.reddit.com/r/DreamonInteractive/" target="_blank" rel="noopener noreferrer">
+                                            <FontAwesomeIcon icon={faReddit} aria-hidden="true" />
+                                        </Nav.Link>
+                                    </Col>
+                                    <Col className="text-center">
+                                        <Nav.Link href="https://x.com/DreamonInt" target="_blank" rel="noopener noreferrer">
+                                            <FontAwesomeIcon icon={faXTwitter} aria-hidden="true" />
                                         </Nav.Link>
                                     </Col>
                                 </Row>

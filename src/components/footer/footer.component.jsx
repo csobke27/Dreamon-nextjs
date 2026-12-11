@@ -1,6 +1,8 @@
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faDiscord, faYoutube, faInstagram, faFacebook, faReddit, faXTwitter, faItchIo, faSteam } from '@fortawesome/free-brands-svg-icons';
 
 import Animation from '../animation-section/animation-section.component';
 
@@ -10,55 +12,65 @@ const Footer = () => {
             <Animation type="fade-in">
             <Row>
                 <div className="d-md-none footer-divider"></div>
-                <Col className="social-col" xs={12}>
+                <Col className="social-col" md={6}>
                     <div className="footer-sub-container">
                         <h5 className="footer-header-5">Follow us on:</h5>
                         <div className="d-inline-flex footer-social-link">
-                            <a className="footer-link" href="https://discord.gg/dzW8VxDh4a" target="_blank" rel="noopener noreferrer">
-                                <img alt="Discord" src="/images/discord-circle.png" width="30" height="30" className="me-2" />
-                                Discord
-                            </a>
-                        </div>
-                        <br></br>
-                        <div className="d-inline-flex footer-social-link">
-                            <a className="footer-link" href="https://www.twitch.tv/rattacookie" target="_blank" rel="noopener noreferrer">
-                                <img alt="Twitch" src="/images/twitch-circle.png" width="30" height="30" className="me-2" />
-                                Twitch
-                            </a>
-                        </div>
-                        <br></br>
-                        <div className="d-inline-flex footer-social-link">
                             <a className="footer-link" href="https://www.youtube.com/@DreamonInteractive" target="_blank" rel="noopener noreferrer">
-                                <img alt="YouTube" src="/images/youtube-circle.png" width="30" height="30" className="me-2" />
+                                <FontAwesomeIcon icon={faYoutube} aria-hidden="true" />
                                 YouTube
                             </a>
                         </div>
                         <br></br>
                         <div className="d-inline-flex footer-social-link">
-                            <a className="footer-link" href="https://www.facebook.com/profile.php?id=61573985252362" target="_blank" rel="noopener noreferrer">
-                                <img alt="Facebook" src="/images/facebook-circle.png" width="30" height="30" className="me-2" />
+                            <a className="footer-link" href="https://www.instagram.com/dreamoninteractive/" target="_blank" rel="noopener noreferrer">
+                                <FontAwesomeIcon icon={faInstagram} aria-hidden="true" />
+                                Instagram
+                            </a>
+                        </div>
+                        <br></br>
+                        <div className="d-inline-flex footer-social-link">
+                            <a className="footer-link" href="https://www.facebook.com/DreamonInteractive/" target="_blank" rel="noopener noreferrer">
+                                <FontAwesomeIcon icon={faFacebook} aria-hidden="true" />
                                 Facebook
                             </a>
                         </div>
                         <br></br>
                         <div className="d-inline-flex footer-social-link">
-                            <a className="footer-link" href="https://www.tiktok.com/@dreamonsocial" target="_blank" rel="noopener noreferrer">
-                                <img alt="TikTok" src="/images/tiktok-circle.png" width="30" height="30" className="me-2" />
-                                TikTok
+                            <a className="footer-link" href="https://www.reddit.com/r/DreamonInteractive/" target="_blank" rel="noopener noreferrer">
+                                <FontAwesomeIcon icon={faReddit} aria-hidden="true" />
+                                Reddit
+                            </a>
+                        </div>
+                        <br></br>
+                        <div className="d-inline-flex footer-social-link">
+                            <a className="footer-link" href="https://x.com/DreamonInt" target="_blank" rel="noopener noreferrer">
+                                <FontAwesomeIcon icon={faXTwitter} aria-hidden="true" />
+                                X
                             </a>
                         </div>
                     </div>
                 </Col>
                 <div className="d-md-none footer-divider"></div>
-                {/* <Col className="social-col" md={6}>
+                <Col className="social-col" md={6}>
                     <div className="footer-sub-container">
-                        <h5 className="footer-header-5">Help us out on our journey:</h5>
-                        <div className="">
-                            <a className="footer-link" href="https://www.gofundme.com/f/nyx-legacy-a-story-to-be-told" target="_blank" rel="noopener noreferrer">GoFundMe</a>
+                        <h5 className="footer-header-5">More we offer:</h5>
+                        <div className="d-inline-flex footer-social-link">
+                            <a className="footer-link" href="https://rattacookie.itch.io/" target="_blank" rel="noopener noreferrer">
+                                <FontAwesomeIcon icon={faItchIo} aria-hidden="true" className="me-2" />
+                                Itch.io
+                            </a>
+                        </div>
+                        <br></br>
+                        <div className="d-inline-flex footer-social-link">
+                            <a className="footer-link" href="https://store.steampowered.com/search/?publisher=Dreamon%20Interactive" target="_blank" rel="noopener noreferrer">
+                                <FontAwesomeIcon icon={faSteam} aria-hidden="true" className="me-2" />
+                                Steam
+                            </a>
                         </div>
                     </div>
-                </Col> */}
-                {/* <div className="d-md-none footer-divider"></div> */}
+                </Col>
+                <div className="d-md-none footer-divider"></div>
             </Row>
             </Animation>
             <Row>
